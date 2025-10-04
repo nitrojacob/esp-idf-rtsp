@@ -53,3 +53,8 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+managed_components/*
+build/*
+*.lock
+*.old
